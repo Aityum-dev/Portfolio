@@ -1,51 +1,53 @@
-# Portfolio - Aityum
+# Portfolio Aiman Kaidi
 
-Interactive portfolio website showcasing my projects, skills, and experience as a computer science student. Built with HTML, CSS, and JavaScript featuring interactive modals, responsive design, and modern UI effects.
+Portfolio personnel, en HTML, CSS et JavaScript, sans framework ni dépendance.
 
-## 🚀 Features
+En ligne : https://aityum-dev.github.io/Portfolio/
 
-- **Responsive Design**: Fully responsive layout that works on all devices
-- **Interactive Project Modals**: Click on project cards to see detailed information
-- **Smooth Animations**: Fade-in effects and smooth scrolling
-- **Modern UI**: Gradient effects, hover animations, and clean design
-- **Icon Integration**: Font Awesome and Devicon for professional icons
-
-## 🛠️ Technologies
-
-- HTML5
-- CSS3 (Grid, Flexbox, Animations)
-- Vanilla JavaScript
-- Font Awesome
-- Devicon
-
-## 📁 Structure
+## Structure
 
 ```
 Portfolio/
-├── index.html      # Main HTML file
-├── style.css       # Styles and animations
-├── script.js       # Interactive functionality
-└── README.md       # Documentation
+├── index.html
+├── css/
+│   ├── variables.css
+│   ├── base.css
+│   ├── layout.css
+│   └── components.css
+├── js/
+│   ├── theme.js
+│   └── main.js
+├── images/
+│   ├── favicon.svg
+│   └── photo.jpg
+└── documents/
+    └── CV-Aiman-Kaidi.pdf
 ```
 
-## 🎨 Sections
+| Fichier | Rôle |
+| --- | --- |
+| `css/variables.css` | Couleurs des thèmes clair et sombre, polices, rayons |
+| `css/base.css` | Reset et styles globaux |
+| `css/layout.css` | En-tête, sections, pied de page, responsive |
+| `css/components.css` | Boutons, hero, projets, compétences, parcours, à propos, contact |
+| `js/theme.js` | Applique le thème enregistré avant l'affichage |
+| `js/main.js` | Bouton de thème, photo, année du pied de page |
 
-1. **Hero** - Introduction and call-to-action
-2. **About** - Personal presentation and statistics
-3. **Skills** - Technical skills categorized with icons
-4. **Projects** - Portfolio projects with detailed modals
-5. **Education** - Academic timeline
-6. **Interests** - Personal interests and hobbies
-7. **Contact** - Contact information and links
+## Images et documents
 
-## 🔗 Live Demo
+Tous les chemins sont relatifs à la racine du dépôt :
 
-Visit: https://github.com/Aityum-dev
+- `images/photo.jpg` : photo de la section À propos (format 4:5). Sans ce fichier, les initiales s'affichent.
+- `documents/CV-Aiman-Kaidi.pdf` : CV téléchargeable depuis l'en-tête, le hero et la section Contact.
 
-## 📝 License
+## Lancer en local
 
-© 2025 Aityum - All rights reserved
+```bash
+python3 -m http.server
+```
 
----
+Puis ouvrir http://localhost:8000.
 
-**Student** at IUT2 Grenoble - BUT Informatique
+## Déploiement
+
+GitHub Pages : Settings > Pages > Deploy from a branch > `main` / `root`.

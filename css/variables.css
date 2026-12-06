@@ -1,0 +1,23 @@
+:root {
+  --font: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --container: 1160px;
+  --radius: 8px;
+
+  --bg: #FFFFFF;
+  --surface: #F2F2F3;
+  --text: #18181B;
+  --muted: #55555B;
+  --faint: #6B6B72;
+  --line: #E4E4E7;
+  --accent: #2B58B1;
+}
+
+[data-theme="dark"] {
+  --bg: #0F0F11;
+  --surface: #1A1A1D;
+  --text: #F2F2F3;
+  --muted: #B0B0B6;
+  --faint: #909097;
+  --line: #2A2A2E;
+  --accent: #81AAF7;
+}
